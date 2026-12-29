@@ -108,3 +108,5 @@ Documentation for the integration:
 - Streamlit containers: https://docs.streamlit.io/develop/api-reference/layout/st.container
 - MCP Python SDK: https://pypi.org/project/mcp/1.29.0/
 - Groq model: https://console.groq.com/docs/model/openai/gpt-oss-120b
+#   A I - t e c h n i c a l - a n d - e r r o r - d e t e c t i o n  
+ 
