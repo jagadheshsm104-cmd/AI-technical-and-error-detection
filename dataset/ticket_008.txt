@@ -1,0 +1,10 @@
+Ticket ID: TICKET-008
+Title: Python PermissionError
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \bpermissionerror\b|\[errno 13\]|permission denied
+Aliases: access denied cannot open file permission
+Error Message: PermissionError: [Errno 13] Permission denied: 'report.csv'
+Cause: The process may not have access to the file or directory, or the file is locked.
+Fix: Check the target path, ownership, access permissions and whether another process holds the file. Use only approved permissions; do not disable security or run as administrator by default.
+Next Step: Ask the resource owner for access if necessary; escalate with the path and operation.
+Source: https://docs.python.org/3/library/exceptions.html#PermissionError

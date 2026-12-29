@@ -1,0 +1,10 @@
+Ticket ID: TICKET-003
+Title: Python SyntaxError
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \bsyntaxerror\b|invalid syntax|unterminated string literal
+Aliases: unexpected token missing colon invalid python syntax
+Error Message: SyntaxError: invalid syntax
+Cause: Python could not parse the source; the indicated line or preceding line may contain missing punctuation or unsupported syntax.
+Fix: Inspect the indicated line and previous line. Check parentheses, quotes, colons, and Python version. Run python -m py_compile <file.py>.
+Next Step: Fix remaining parse errors and run the script again.
+Source: https://docs.python.org/3/tutorial/errors.html#syntax-errors

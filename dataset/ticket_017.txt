@@ -1,0 +1,10 @@
+Ticket ID: TICKET-017
+Title: Database connection failure
+Data Type: Synthetic training example (not a real customer record)
+Signatures: could not connect to (?:the )?(?:database|server)|database connection (?:failed|refused|failure)|\b(?:operationalerror|sqlstate)\b.*(?:connect|08001|08006)|connection refused.*(?:postgres|mysql|database)
+Aliases: postgresql database connection refused database unavailable sql connectivity
+Error Message: psycopg OperationalError: could not connect to server: Connection refused
+Cause: The database service may be unavailable, the endpoint may be wrong, or network/authentication settings may prevent access.
+Fix: Verify host, port and database status through approved tools. Check network reachability and connection configuration without printing credentials. Use the required TLS settings.
+Next Step: Escalate with sanitized driver error, endpoint type and time of failure.
+Source: https://www.postgresql.org/docs/current/client-authentication-problems.html

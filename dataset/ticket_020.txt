@@ -1,0 +1,10 @@
+Ticket ID: TICKET-020
+Title: HTTP connection timeout
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \b(?:connecttimeout|readtimeout|timeouterror)\b|connection timed out|request timed out|read timed out|connection timeout
+Aliases: http network slow request timeout connection read
+Error Message: requests.exceptions.ConnectTimeout: connection timed out
+Cause: Network latency, unreachable service or a slow response may exceed the configured timeout.
+Fix: Check endpoint and service health, DNS and network connectivity. Set explicit connection and read timeouts and retry only safe operations with bounded backoff.
+Next Step: Escalate with duration, sanitized error and service status if repeated.
+Source: https://requests.readthedocs.io/en/latest/user/quickstart/#timeouts

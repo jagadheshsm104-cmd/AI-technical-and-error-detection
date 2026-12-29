@@ -1,0 +1,10 @@
+Ticket ID: TICKET-007
+Title: Python FileNotFoundError
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \bfilenotfounderror\b|\[errno 2\]|no such file or directory
+Aliases: missing file incorrect path working directory
+Error Message: FileNotFoundError: [Errno 2] No such file or directory: 'data.csv'
+Cause: The path does not exist relative to the current working directory, or the name is wrong.
+Fix: Inspect pathlib.Path.cwd() and Path(path).exists(). Check the filename and path. Resolve relative paths from an intended base directory.
+Next Step: Verify that the file is present and accessible before opening it.
+Source: https://docs.python.org/3/library/exceptions.html#FileNotFoundError

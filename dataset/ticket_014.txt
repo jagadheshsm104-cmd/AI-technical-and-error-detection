@@ -1,0 +1,10 @@
+Ticket ID: TICKET-014
+Title: HTTP 404 Not Found
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \b404\b|\bnot found\b
+Aliases: missing endpoint resource wrong url route
+Error Message: HTTP 404 Not Found: /api/v1/items
+Cause: The resource or route may not exist, or the URL or API version may be wrong.
+Fix: Check the base URL, path, resource identifier, HTTP method and API version. Verify routing or deployment configuration.
+Next Step: Retry the corrected route and escalate with request ID if the resource should exist.
+Source: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404

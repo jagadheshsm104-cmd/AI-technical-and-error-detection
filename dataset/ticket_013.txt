@@ -1,0 +1,10 @@
+Ticket ID: TICKET-013
+Title: HTTP 403 Forbidden
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \b403\b|\bforbidden\b
+Aliases: server denies access insufficient permissions http api
+Error Message: HTTP 403 Forbidden: access to resource denied
+Cause: The server refuses access, often because the authenticated identity lacks required permissions.
+Fix: Verify resource permissions, role assignments and policy restrictions. Ask the resource owner for the minimum necessary access.
+Next Step: Escalate with the sanitized request ID and identity role; do not bypass access controls.
+Source: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403

@@ -1,0 +1,10 @@
+Ticket ID: TICKET-011
+Title: HTTP 400 Bad Request
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \b400\b|bad request
+Aliases: http api invalid request malformed payload
+Error Message: HTTP 400 Bad Request: invalid JSON payload
+Cause: The request may have malformed JSON, missing fields or an invalid parameter.
+Fix: Check the API schema, HTTP method, Content-Type and request body. Validate JSON and remove unsupported fields. Retry only after correcting the request.
+Next Step: Record the sanitized response error and request ID if the issue persists.
+Source: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/400

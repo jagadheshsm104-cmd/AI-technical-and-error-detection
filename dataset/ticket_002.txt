@@ -1,0 +1,10 @@
+Ticket ID: TICKET-002
+Title: Python ImportError
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \bimporterror\b|cannot import name|circular import
+Aliases: cannot import symbol from module partially initialized module
+Error Message: ImportError: cannot import name 'Widget' from 'example'
+Cause: The name may not exist in the installed version, or a circular import or shadowing file may interfere.
+Fix: Check the traceback and installed package version; compare the import with the library documentation. Rename a conflicting local module or refactor circular imports. Avoid upgrading blindly.
+Next Step: Re-run the failing import in a minimal script; escalate with package version and traceback.
+Source: https://docs.python.org/3/library/exceptions.html#ImportError

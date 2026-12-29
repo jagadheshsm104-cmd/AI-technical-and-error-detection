@@ -1,0 +1,10 @@
+Ticket ID: TICKET-006
+Title: Python NameError
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \bnameerror\b|name .{1,80} is not defined|\bunboundlocalerror\b
+Aliases: undefined variable not defined python scope
+Error Message: NameError: name 'total' is not defined
+Cause: A variable or function name is unavailable in the current scope.
+Fix: Check spelling, capitalization, assignment order, imports and scope. Initialize the value on every necessary branch.
+Next Step: Re-run the failing path and add a test for the variable's initialization.
+Source: https://docs.python.org/3/library/exceptions.html#NameError

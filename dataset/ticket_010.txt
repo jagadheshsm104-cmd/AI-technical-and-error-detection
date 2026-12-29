@@ -1,0 +1,10 @@
+Ticket ID: TICKET-010
+Title: PowerShell virtual environment activation blocked
+Data Type: Synthetic training example (not a real customer record)
+Signatures: running scripts is disabled|\bpssecurityexception\b|activate\.ps1.*(?:disabled|cannot be loaded)|execution policy.*(?:blocked|restricted)
+Aliases: powershell windows venv activation script restricted policy
+Error Message: Activate.ps1 cannot be loaded because running scripts is disabled on this system.
+Cause: PowerShell execution policy may restrict the activation script.
+Fix: Check Get-ExecutionPolicy -List. You can avoid policy changes by running .\venv\Scripts\python.exe directly. If activation is required, ask your administrator for an approved policy.
+Next Step: Verify the chosen interpreter with its --version option; do not bypass organizational policy.
+Source: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies

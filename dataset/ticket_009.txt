@@ -1,0 +1,10 @@
+Ticket ID: TICKET-009
+Title: Pip distribution not found
+Data Type: Synthetic training example (not a real customer record)
+Signatures: no matching distribution found|could not find a version that satisfies
+Aliases: pip install package incompatible python version distribution
+Error Message: ERROR: No matching distribution found for example-package
+Cause: No matching distribution may exist for the requested version, interpreter, operating system or configured index.
+Fix: Check package spelling, supported Python versions, system architecture and configured package index. Choose a supported dependency version from the trusted index.
+Next Step: Run python -m pip check and retry. Escalate with the sanitized installer output.
+Source: https://pip.pypa.io/en/stable/cli/pip_install/

@@ -1,0 +1,10 @@
+Ticket ID: TICKET-012
+Title: HTTP 401 Unauthorized
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \b401\b|unauthorized|invalid (?:api )?key|invalid access token
+Aliases: api authentication failed expired bearer credentials
+Error Message: HTTP 401 Unauthorized: invalid access token
+Cause: Authentication credentials may be absent, expired or invalid.
+Fix: Check the expected authentication scheme, token expiration and configured secret without printing it. Reauthenticate through the approved flow.
+Next Step: Confirm the same request succeeds with valid credentials; contact the identity provider if needed.
+Source: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/401

@@ -1,0 +1,10 @@
+Ticket ID: TICKET-015
+Title: HTTP 429 Too Many Requests
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \b429\b|too many requests|rate.limit.exceeded|tokens per minute
+Aliases: api throttling quota tpm requests rate limit
+Error Message: HTTP 429 Too Many Requests: rate limit exceeded
+Cause: The client exceeded a request or token quota within a time window.
+Fix: Honor Retry-After when present. Reduce request frequency and prompt size; use bounded exponential backoff for safe retries. Review quota and usage.
+Next Step: Monitor rate-limit headers and escalate if normal traffic continues to be rejected.
+Source: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429

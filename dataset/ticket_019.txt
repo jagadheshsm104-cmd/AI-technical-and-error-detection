@@ -1,0 +1,10 @@
+Ticket ID: TICKET-019
+Title: Port already in use
+Data Type: Synthetic training example (not a real customer record)
+Signatures: address already in use|port .{0,20}already in use|\beaddrinuse\b|\[errno 98\]|\b10048\b
+Aliases: socket bind port occupied network address in use
+Error Message: OSError: [Errno 98] Address already in use
+Cause: Another process may already be listening on the requested port.
+Fix: Identify the listener using approved OS tools (e.g. netstat -ano on Windows). Stop only your own known process gracefully, or configure a different available port.
+Next Step: Restart the application and verify the intended port; ask an administrator if the listener is unknown.
+Source: https://docs.python.org/3/library/errno.html

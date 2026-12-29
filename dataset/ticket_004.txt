@@ -1,0 +1,10 @@
+Ticket ID: TICKET-004
+Title: Python IndentationError
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \bindentationerror\b|\btaberror\b|expected an indented block|unexpected indent|inconsistent use of tabs
+Aliases: python indentation mixing tabs spaces
+Error Message: IndentationError: expected an indented block
+Cause: Block indentation is absent or inconsistent.
+Fix: Use consistent four-space indentation, indent the body after a colon, and convert tabs to spaces using the editor.
+Next Step: Run python -m py_compile <file.py> and review the indicated block.
+Source: https://docs.python.org/3/library/exceptions.html#IndentationError

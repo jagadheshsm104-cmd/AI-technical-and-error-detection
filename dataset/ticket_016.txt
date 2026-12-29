@@ -1,0 +1,10 @@
+Ticket ID: TICKET-016
+Title: Azure App Service HTTP 500 Internal Server Error
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \b500\b|internal server error
+Aliases: http server application exception backend azure app service
+Error Message: Azure App Service HTTP 500 Internal Server Error
+Cause: An unhandled application exception or server configuration issue may prevent successful requests.
+Fix: Check application logs and recent deployments. For Azure App Service, inspect Diagnose and solve problems and correlate the request ID. Reproduce safely in a test environment.
+Next Step: Escalate with sanitized logs and deployment version if the root cause cannot be isolated.
+Source: https://learn.microsoft.com/en-us/azure/app-service/overview-diagnostics

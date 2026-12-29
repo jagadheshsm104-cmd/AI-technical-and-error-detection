@@ -1,0 +1,10 @@
+Ticket ID: TICKET-018
+Title: Git merge conflict
+Data Type: Synthetic training example (not a real customer record)
+Signatures: merge conflict|conflict \(content\)|unmerged paths|automatic merge failed
+Aliases: git conflicting edits unmerged merge failed
+Error Message: CONFLICT (content): Merge conflict in app.py
+Cause: Git could not automatically merge overlapping changes.
+Fix: Run git status, inspect conflict markers, edit the file to retain the intended changes, test, then git add <file> and complete the merge. Use git merge --abort only if you intentionally want to cancel.
+Next Step: Confirm tests and git status before pushing; coordinate with the other contributor.
+Source: https://git-scm.com/docs/git-merge

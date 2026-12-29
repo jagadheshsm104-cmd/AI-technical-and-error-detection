@@ -1,0 +1,10 @@
+Ticket ID: TICKET-005
+Title: Python TypeError
+Data Type: Synthetic training example (not a real customer record)
+Signatures: \btypeerror\b|unsupported operand type|object is not callable|missing .*required positional argument
+Aliases: wrong argument type cannot add string number
+Error Message: TypeError: unsupported operand type(s) for +: 'int' and 'str'
+Cause: An operation or function received a value of an incompatible type or incorrect arguments.
+Fix: Inspect type(value) and the function signature. Convert values intentionally or correct the call. Do not suppress the exception without understanding it.
+Next Step: Add a minimal test for the expected input types.
+Source: https://docs.python.org/3/library/exceptions.html#TypeError
